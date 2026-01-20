@@ -9,7 +9,7 @@ const TodoList = () => {
   return (
     <div className="bg-white w-[50%] mx-auto p-10 shadow-md rounded-lg flex gap-4">
       {todos.length > 0 ? (
-        <div className=" w-full  flex flex-col gap-3">
+        <div className=" w-full flex flex-col gap-4">
           {todos?.map((item) => (
             <SingleTodoItem
               key={item.key}
